@@ -13,26 +13,33 @@ Over the week, I saw and demo'd a number current & new technologies, and more im
 
 **Mapbox Party** - like most #geohipster's, I went to the Mapbox Party during UC. I hung out and met tons of people, got some temporary tattoos, and spent 5 seconds with Eric G ([which was immortalized by ArcVancouver](https://twitter.com/ArcVancouver/status/623768266486329344)).  
 
+**UX/UI** - there were some pretty cool software-agnostic session on ux/ui. Being thrown into this role lately, while fun, I've learned I need a better basic understanding of experience and interface concepts.  
+
 **Other Cool Things Worth Mentioning:**
 * [Maptime Conjunction](https://twitter.com/vancematthews/status/623299080148496384)
 * [GeoTacos @ The GeoDev Meetup](https://instagram.com/p/5davMbDcyC/)
 * [First Uber / First In & Out](https://instagram.com/p/5aMdShCBQW/)
 * [My 11yr Old](https://twitter.com/jonahadkins/status/624402908008681472)  
 
-**One Important Thing I Realized**:  
+**Two Importants Thing I Realized**:  
   
-Many (at least 10) people I met were very complimentary to me about blog posts, maps, etc I have posted online. Besides making me feel super-awesome, I realized that yes, people see what you do online. While you may not get 1 million favorites, likes, etc - there are many-many people out there who appreciate what you do. 
+* Many (at least 10) people I met were very complimentary to me about blog posts, maps, etc I have posted online. Besides making me feel super-awesome, I realized that yes, people see what you do online. While you may not get 1 million favorites, likes, etc - there are many-many people out there who appreciate what you do.  
+
+* Only about 3%-5% (i made that up, but prolly true) of Esri users/conference attendees know about things outside of Esri. Which sux, but makes the first thing I realized even more important.
 
 Did I miss something? Got questions? Hit me up [on the twitters!](https://twitter.com/jonahadkins) - now back to [trying to out-edit](https://twitter.com/jonahadkins/status/620590923055894529) the Mapbox Data Team in my hood.
 ***
 
 ### Presentations  
 This year I presented twice:
-* a paper session the data visualization work I do as part of [the NSGEM project](https://twitter.com/gisincorporated/status/623883946468769792) with the Navy Energy Program.  
-[Check Out My Slides For "Communicating Big Data"](http://jonahadkins.github.io/communicating_big_data/#/)  
-* a lightning talk on ArcGIS Open Data & OpenStreetMap  
-[Check Out My Slides For "Open Data, OpenStreetMap, & You"](http://jonahadkins.github.io/open-lightning-talk/#0)  
+* a paper session the data visualization work I do as part of [the NSGEM project](https://twitter.com/gisincorporated/status/623883946468769792) with the Navy Energy Program.  [Check Out My Slides For "Communicating Big Data"](http://jonahadkins.github.io/communicating_big_data/#/)  
 
+![](https://pbs.twimg.com/media/CKh7JKhUsAA5tex.jpg)    
+
+* a lightning talk on ArcGIS Open Data & OpenStreetMap [Check Out My Slides For "Open Data, OpenStreetMap, & You"](http://jonahadkins.github.io/open-lightning-talk/#0)  
+
+![](https://pbs.twimg.com/media/CKezNDuUcAEV72q.jpg)  
+ 
 ***
 
 ### Map Gallery  
@@ -55,5 +62,4 @@ I usually submit a collection of work and spare time maps, that never seem to wi
 The charming, southern city of Savannah, Georgia, is considered by many to be the most haunted city in America. Fueled by some stories that have been told for hundreds of years and more recently in the book and movie, Midnight in the Garden of Good and Evil, visitors tour the city every night with the hopes to witness something spooky.As you read the stories behind Savannah's scariest places on the left, use the P.K.E. Meter on the map to search for the spectre who haunts that location. Turn your lights off, press play, and explore Savannah's Most Haunted Places.  
 
 [Explore Savannah's Most Haunted Places](http://jonahadkins.github.io/ghost-stories/)
-
 
