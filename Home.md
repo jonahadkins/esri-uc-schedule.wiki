@@ -18,6 +18,7 @@ Over the week, I saw and demo'd a number current & new technologies, and more im
   
 Many (at least 10) people I met were very complimentary to me about blog posts, maps, etc I have posted online. Besides making me feel super-awesome, I realized that yes, people see what you do online. While you may not get 1 million favorites, likes, etc - there are many-many people out there who appreciate what you do. 
 
+Did I miss something? Got questions? Hit me up [on the twitters!](https://twitter.com/jonahadkins)
 ***
 
 ### Presentations  
