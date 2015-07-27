@@ -1,4 +1,2 @@
 2015 esri-uc recap!
 
-<blockquote class="twitter-tweet" lang="en"><p lang="en" dir="ltr">Is Freddie Mercury or <a href="https://twitter.com/jonahadkins">@jonahadkins</a> doing this presentation on NSGEM? ;) <a href="https://twitter.com/hashtag/esriuc2015?src=hash">#esriuc2015</a> <a href="https://twitter.com/hashtag/EsriUC?src=hash">#EsriUC</a> <a href="http://t.co/B4UMbXrRBj">http://t.co/B4UMbXrRBj</a> <a href="http://t.co/g8oxbqzEnk">pic.twitter.com/g8oxbqzEnk</a></p>&mdash; GISi (@gisincorporated) <a href="https://twitter.com/gisincorporated/status/623883946468769792">July 22, 2015</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>````
