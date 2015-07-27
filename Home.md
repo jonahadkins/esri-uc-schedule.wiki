@@ -1,12 +1,17 @@
 # My Week @ #esriuc 
 Last week, along with about 15k other people, I attended the Esri UC in San Diego. The annual conference, like most, provides excellent opportunities to network with colleagues, meet new people (esp. meeting online people IRL), learn what's new in Esri tech, and most importantly hand out a stack of [#geohipster](https://twitter.com/geohipster) stickers. Below is a quick summary of my week.  
   
-Over the week, I saw and demo'd a number current & new technologies, and more importantly the people behind it.  
-* **Vector Tiles** - omitting any previous discussion on the topic - I spent about 20-30 minutes with [Craig WIlliams](https://twitter.com/williamscraigm), and got the skinny Esri's implementation of the [Mapox Vector Tile Spec](https://github.com/mapbox/vector-tile-spec). Of note, they are still working on how it will fit into the Esri ecosystem (credits, AGOL, etc), they are working on a style editor gui, and they are using sprites to render highway shields and related symbology. Tile creation will happen through a series of geo-processing tasks in ArcGIS Pro - with an expected release around Q1, 2016 (developer access before that).
-* **Cedar** - spent some time with [Dave Bouwman](https://twitter.com/dbouwman) looking at [Cedar Charts](http://esri.github.io/cedar/), a product from the Esri DC crew. Pretty neat stuff i'm looking forward to digging into as we migrate a work project from amCharts.  
-* **Mapillary** - During the Open Data SIG, I met [Johan](https://twitter.com/gyllen) and [Janine](https://twitter.com/janineyoong) from Mapillary. I'd been meaning to get in depth with it and talking with them convinced me to make it happen. Cool stuff that I look forward to sharing and maptiming soon. [Check out my test sequence!!](https://twitter.com/jonahadkins/status/625117145882624000)  
-* **OpenStreetMap** - I went to the [1 OSM Session](https://twitter.com/jonahadkins/status/623894854297227264). It was a decent overview of the OSM Toolbar in ArcMap, and there were around 40-50 interested attendees. Lots of questions from the crowd on what, if any, improvements Esri will be making in regards to OSM, of note was the mention of getting OSM data as feature services in AGOL. Interesting that Esri users want access to OSM geometries and attributes, and how that fits with the existing community maps framework.
-* **Mapbox Party** - like most #geohipster's, I went to the Mapbox Party during UC. I hung out and met tons of people, got some temporary tattoos, and spent 5 seconds with Eric G ([which was immortalized by ArcVancouver](https://twitter.com/ArcVancouver/status/623768266486329344)).  
+Over the week, I saw and demo'd a number current & new technologies, and more importantly the people behind it. 
+ 
+**Vector Tiles** - I spent about 20-30 minutes with [Craig WIlliams](https://twitter.com/williamscraigm), and got the skinny Esri's implementation of the [Mapox Vector Tile Spec](https://github.com/mapbox/vector-tile-spec). Of note, they are still working on how it will fit into the Esri ecosystem (credits, AGOL, etc), they are working on a style editor gui, and they are using sprites to render highway shields and related symbology. Tile creation will happen through a series of geo-processing tasks in ArcGIS Pro - with an expected release around Q1, 2016 (developer access before that).  
+
+**Cedar** - spent some time with [Dave Bouwman](https://twitter.com/dbouwman) looking at [Cedar Charts](http://esri.github.io/cedar/), a product from the Esri DC crew. Pretty neat stuff i'm looking forward to digging into as we migrate a work project from amCharts.  
+
+**Mapillary** - During the Open Data SIG, I met [Johan](https://twitter.com/gyllen) and [Janine](https://twitter.com/janineyoong) from Mapillary. I'd been meaning to get in depth with it and talking with them convinced me to make it happen. Cool stuff that I look forward to sharing and maptiming soon. [Check out my test sequence!!](https://twitter.com/jonahadkins/status/625117145882624000)  
+
+**OpenStreetMap** - I went to the [1 OSM Session](https://twitter.com/jonahadkins/status/623894854297227264). It was a decent overview of the OSM Toolbar in ArcMap, and there were around 40-50 interested attendees. Lots of questions from the crowd on what, if any, improvements Esri will be making in regards to OSM, of note was the mention of getting OSM data as feature services in AGOL. Interesting that Esri users want access to OSM geometries and attributes, and how that fits with the existing community maps framework.  
+
+**Mapbox Party** - like most #geohipster's, I went to the Mapbox Party during UC. I hung out and met tons of people, got some temporary tattoos, and spent 5 seconds with Eric G ([which was immortalized by ArcVancouver](https://twitter.com/ArcVancouver/status/623768266486329344)).  
 
 **Other Cool Things Worth Mentioning:**
 * [Maptime Conjunction](https://twitter.com/vancematthews/status/623299080148496384)
@@ -18,7 +23,7 @@ Over the week, I saw and demo'd a number current & new technologies, and more im
   
 Many (at least 10) people I met were very complimentary to me about blog posts, maps, etc I have posted online. Besides making me feel super-awesome, I realized that yes, people see what you do online. While you may not get 1 million favorites, likes, etc - there are many-many people out there who appreciate what you do. 
 
-Did I miss something? Got questions? Hit me up [on the twitters!](https://twitter.com/jonahadkins)
+Did I miss something? Got questions? Hit me up [on the twitters!](https://twitter.com/jonahadkins) - now back to [trying to out-edit](https://twitter.com/jonahadkins/status/620590923055894529) the Mapbox Data Team in my hood.
 ***
 
 ### Presentations  
