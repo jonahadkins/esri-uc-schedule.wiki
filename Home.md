@@ -1,1 +1,1 @@
-Welcome to the esri-uc-schedule wiki!
+2015 esri-uc recap!
