@@ -15,6 +15,10 @@ Over the week, I saw and demo'd a number current & new technologies, and more im
 
 **UX/UI** - there were some pretty cool software-agnostic session on ux/ui. Being thrown into this role lately, while fun, I've learned I need a better basic understanding of experience and interface concepts.  
 
+**Open Data SIG** - hosted by Esri's DC Office, this was [a great session with lightning talks](https://twitter.com/kachelriess/status/623673934685188096) focused on users of the ArcGIS Open Data offering. There was pretty neat demo of the upcoming [Geohash feature](http://blogs.esri.com/esri/arcgis/files/2015/06/GeohashCensus.png) that will help users visualize counts of data at a glance. ([Ask Andrew](https://twitter.com/stauaj) why squares instead of hexagons)
+
+**GeoDev Meetup** - always an awesome opportunity to network. Got to pick [Patrick Arlt's](https://twitter.com/patrickarlt) brain about Esri Leaflet, new Js libraries and how cool [Nate Goldman](https://twitter.com/ungoldman) is.
+
 **Other Cool Things Worth Mentioning:**
 * [Maptime Conjunction](https://twitter.com/vancematthews/status/623299080148496384)
 * [GeoTacos @ The GeoDev Meetup](https://instagram.com/p/5davMbDcyC/)
